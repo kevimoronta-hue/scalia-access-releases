@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "notes": "Nueva versión de Scalia Access.",
+  "pub_date": "2026-12-17T23:03:38.725Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdUErRVZDcnlrRUYvY2NBSlhweGRQcjJKdGRRN1kyeWRjT1RMQ1dFY0IwVkF0dUVRMStiSGJlVUV5QXFPNjRjMEl5QWl5OUtBMHlTclhpa1dLT1VWekJJZnpNMGIvMWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQ4NjEwCWZpbGU6U2NhbGlhIEFjY2Vzc18wLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjAKb1phcmpVbFR3L3JQeHg5d2UrZ284V3Z5elJNT2ZKL0JHVmUxRkYrN3RRelZCb0g4eHpLdUFHcXdZMyt4TVNMZHlWOHhvQzZZK29LTVVXVmtkaVlaQXc9PQo=",
+      "url": "https://raw.githubusercontent.com/kevimoronta-hue/scalia-access-releases/main/Scalia-Access-0.2.0-setup.exe"
+    }
+  }
+}
